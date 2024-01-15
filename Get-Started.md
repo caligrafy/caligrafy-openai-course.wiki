@@ -9,9 +9,11 @@ This is an outstanding course that will empower you to build AI assistants quick
 ## Course Structure
 - **Video Lectures:** Lectures are video recordings that show practical examples about each topic of the course outline. 
 - **Lecture References:** Every lecture will have a slides or material references that will be posted on github Wiki along with all the relevant code examples
+- **OpenAI Documentation and API Reference:** The [OpenAI Documentation](https://platform.openai.com/docs/overview) and [API Reference](https://platform.openai.com/docs/api-reference) will be referred to frequently in this course
 
 ## Important Resources for this course
 - Most of the video lectures will show examples using a Mac. The written lectures will provide instructions for both PC and Macs.  
+- **OpenAI account:** An OpenAI account needs to be created and needs to be funded ($5-10)
 - **Command Line:** We will need a command line terminal for this course. We will learn the basic commands needed for this course
 - **Code Editor:** There is no specific code editor for this course. You could use VSCode, Brackets, Sublime, PHPStorm, Komodo Edit or any other.
 - **Github:** All the course material, code and exercises are hosted on github
