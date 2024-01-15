@@ -23,7 +23,6 @@ This course shows you how Caligrafy can be used to create powerful AI by interfa
 
 3. **Interfacing with OpenAI**
     > + [Lecture 5: Using OpenAI GPT and DALL.E models](https://github.com/caligrafy/caligrafy-quill/wiki/9.9.4-OpenAI:-ChatGPT,-GPTs,-DALL.E#understanding-caligrafy-openai)
-
     > + [Lecture 6: OpenAI Assistants](https://github.com/caligrafy/caligrafy-quill/wiki/9.9.5-Open-AI:-Assistants)
 
 4. **Wrap Up**
