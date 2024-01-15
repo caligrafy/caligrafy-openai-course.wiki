@@ -16,9 +16,9 @@ This course shows you how Caligrafy can be used to create powerful AI by interfa
     > + [Lecture 1: Welcome to the course](https://github.com/caligrafy/caligrafy-openai-course/wiki/Get-Started)
 
 2. **Getting started on Caligrafy and OpenAI**
-    > + [Lecture 2: Installation and Basics of the MVC framework](https://github.com/caligrafy/caligrafy-quill/wiki/1.-Getting-Started)
+    > + [Lecture 2: Installation and Basics of Caligrafy](https://github.com/caligrafy/caligrafy-quill/wiki/1.-Getting-Started)
     > + [Lecture 3: Initializing OpenAI](https://github.com/caligrafy/caligrafy-quill/wiki/9.9.4-OpenAI:-ChatGPT,-GPTs,-DALL.E)
-    > + [Lecture 4: Using the out-of-the-box Caligrafy controller](https://github.com/caligrafy/caligrafy-quill/wiki/9.9.4-OpenAI:-ChatGPT,-GPTs,-DALL.E#step-3-optional-example-of-caligrafy-openai)
+    > + [Lecture 4: Using the out-of-the-box Caligrafy / OpenAI controller](https://github.com/caligrafy/caligrafy-quill/wiki/9.9.4-OpenAI:-ChatGPT,-GPTs,-DALL.E#step-3-optional-example-of-caligrafy-openai)
 
 
 3. **Interfacing with OpenAI**
