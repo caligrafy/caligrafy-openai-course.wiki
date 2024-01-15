@@ -13,20 +13,18 @@ This course shows you how Caligrafy can be used to create powerful AI by interfa
 ## Lectures
 
 1. Welcome to the course
-    > + [Lecture 1: Welcome to the course](https://github.com/caligrafy/caligrafy-vue-course/wiki/1.1-Lecture-1:-Welcome-to-the-course)
+    > + [Lecture 1: Welcome to the course](https://github.com/caligrafy/caligrafy-openai-course/wiki/Get-Started)
 
-2. **Building the Data Model with Caligrafy PHP**
+2. **Getting started on Caligrafy and OpenAI**
     > + [Lecture 2: Installation and Basics of the MVC framework](https://github.com/caligrafy/caligrafy-quill/wiki/1.-Getting-Started)
-    > + Lecture 3: [Routes](https://github.com/caligrafy/caligrafy-quill/wiki/2.-Routing), [Requests](https://github.com/caligrafy/caligrafy-quill/wiki/3.-Request) and [Controllers](https://github.com/caligrafy/caligrafy-quill/wiki/8.-Controllers)
-    > + Lecture 4: [Database Models](https://github.com/caligrafy/caligrafy-quill/wiki/4.-Models) and [Relationships](https://github.com/caligrafy/caligrafy-quill/wiki/5.-Relationships)
-    > + [Lecture 5: REST-ful API](https://github.com/caligrafy/caligrafy-quill/wiki/9.-Helpers-,-Forms-&-REST-API#restapi)
+    > + [Lecture 3: Initializing OpenAI](https://github.com/caligrafy/caligrafy-quill/wiki/9.9.4-OpenAI:-ChatGPT,-GPTs,-DALL.E)
+    > + [Lecture 4: Using the out-of-the-box Caligrafy controller](https://github.com/caligrafy/caligrafy-quill/wiki/9.9.4-OpenAI:-ChatGPT,-GPTs,-DALL.E#step-3-optional-example-of-caligrafy-openai)
 
-3. **Building basic applications with Vue.js as library**
-    > + [Lecture 6: Vue.js as a library](https://github.com/caligrafy/caligrafy-quill/wiki/9.7.0-Setting-up-Vue.js-as-a-library)
-    > + [Lecture 7: Power your user interface with Vue.js](https://vuejs.org/guide/essentials/application.html)
-    > + [Lecture 8: Optimize your user interface with Vue Components](https://github.com/caligrafy/caligrafy-quill/wiki/9.7.6-Components)
-    > + [Lecture 9: Scale your application with the Caligrafy Vue framework](https://github.com/caligrafy/caligrafy-quill/wiki/9.8.1---Setting-up-the-Vue-application)
-    > + [Lecture 10: Creating Single File Components](https://github.com/caligrafy/caligrafy-quill/wiki/9.8.3-Single-File-Components)
+
+3. **Interfacing with OpenAI**
+    > + [Lecture 5: Using OpenAI GPT and DALL.E models](https://github.com/caligrafy/caligrafy-quill/wiki/9.9.4-OpenAI:-ChatGPT,-GPTs,-DALL.E#understanding-caligrafy-openai)
+
+    > + [Lecture 6: OpenAI Assistants](https://github.com/caligrafy/caligrafy-quill/wiki/9.9.5-Open-AI:-Assistants)
 
 4. **Wrap Up**
-    > + [Lecture 11: Course summary and final thoughts]
+    > + [Lecture 7: Course summary and final thoughts]
