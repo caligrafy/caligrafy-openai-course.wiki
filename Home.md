@@ -18,12 +18,10 @@ This course shows you how Caligrafy can be used to create powerful AI by interfa
 2. **Getting started on Caligrafy and OpenAI**
     > + [Lecture 2: Installation and Basics of Caligrafy](https://github.com/caligrafy/caligrafy-quill/wiki/1.-Getting-Started)
     > + [Lecture 3: Initializing OpenAI](https://github.com/caligrafy/caligrafy-quill/wiki/9.9.4-OpenAI:-ChatGPT,-GPTs,-DALL.E)
-    > + [Lecture 4: Using the out-of-the-box Caligrafy / OpenAI controller](https://github.com/caligrafy/caligrafy-quill/wiki/9.9.4-OpenAI:-ChatGPT,-GPTs,-DALL.E#step-3-optional-example-of-caligrafy-openai)
-
 
 3. **Building GenAI Applications**
-    > + [Lecture 5: Using OpenAI GPT and DALL.E models](https://github.com/caligrafy/caligrafy-quill/wiki/9.9.4-OpenAI:-ChatGPT,-GPTs,-DALL.E#understanding-caligrafy-openai)
-    > + [Lecture 6: OpenAI Assistants](https://github.com/caligrafy/caligrafy-quill/wiki/9.9.5-Open-AI:-Assistants)
+    > + [Lecture 4: Using OpenAI GPT and DALL.E models](https://github.com/caligrafy/caligrafy-quill/wiki/9.9.4-OpenAI:-ChatGPT,-GPTs,-DALL.E#understanding-caligrafy-openai)
+    > + [Lecture 5: OpenAI Assistants](https://github.com/caligrafy/caligrafy-quill/wiki/9.9.5-Open-AI:-Assistants)
 
 4. **Wrap Up**
-    > + [Lecture 7: Course summary and final thoughts]
+    > + [Lecture 6: Course summary and final thoughts]
